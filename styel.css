@@ -892,6 +892,21 @@ footer small {
         left: 15px;
     }
 }
+.map-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #b58b65;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.map-link:hover {
+  background: #96704e;
+  transform: translateY(-3px);
+}
 
 
 /* =========================
